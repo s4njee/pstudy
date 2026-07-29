@@ -15,6 +15,7 @@
 - 📁 **[Docs Folder (`docs/`)](docs/)**  
   Detailed phase guides and musical scores directory.
   - 📖 **[Phase 0 Setup Guide (`docs/phase0.md`)](docs/phase0.md)** — Equipment selection, seating posture, and keyboard geography.
+  - 📖 **[Phase 1 First Sounds & the Staff (`docs/phase1.md`)](docs/phase1.md)** — 5-finger position, treble clef reading, note values, rhythm counting, and first melodies.
 
 - 🎼 **[Ode to Joy — Phase 1 Arrangement (`docs/scores/ode-to-joy-phase1.md`)](docs/scores/ode-to-joy-phase1.md)**  
   Detailed breakdown, note chart, sheet music files (PDF/PNG/MusicXML/MSC3), and practice guide for Beethoven's *Ode to Joy* right-hand 5-finger arrangement.
@@ -38,6 +39,7 @@
 ├── notes.md                           # Core Music Theory & Practice Notes
 └── docs/                              # Detailed Documentation & Scores
     ├── phase0.md                      # Phase 0: Setup & Foundations Guide
+    ├── phase1.md                      # Phase 1: First Sounds & the Staff
     └── scores/                        # Scores & Sheet Music Directory
         ├── ode-to-joy-phase1.md       # Ode to Joy Sheet Music & Practice Guide
         ├── ode-to-joy-phase1.pdf      # Printable PDF Score
