@@ -16,6 +16,8 @@
   Detailed phase guides and musical scores directory.
   - 📖 **[Phase 0 Setup Guide (`docs/phase0.md`)](docs/phase0.md)** — Equipment selection, seating posture, and keyboard geography.
   - 📖 **[Phase 1 First Sounds & the Staff (`docs/phase1.md`)](docs/phase1.md)** — 5-finger position, treble clef reading, note values, rhythm counting, and first melodies.
+  - 📖 **[Phase 2 Right Hand Fluency (`docs/phase2.md`)](docs/phase2.md)** — Eighth notes, dotted rhythms, reading by interval, dynamics, and building fluency through volume.
+  - 📖 **[Phase 3 The Left Hand & Bass Clef (`docs/phase3.md`)](docs/phase3.md)** — Bass clef reading, left-hand 5-finger position, intervals, and the grand staff.
 
 - 🎼 **[Ode to Joy — Phase 1 Arrangement (`docs/scores/ode-to-joy-phase1.md`)](docs/scores/ode-to-joy-phase1.md)**  
   Detailed breakdown, note chart, sheet music files (PDF/PNG/MusicXML/MSC3), and practice guide for Beethoven's *Ode to Joy* right-hand 5-finger arrangement.
@@ -40,6 +42,8 @@
 └── docs/                              # Detailed Documentation & Scores
     ├── phase0.md                      # Phase 0: Setup & Foundations Guide
     ├── phase1.md                      # Phase 1: First Sounds & the Staff
+    ├── phase2.md                      # Phase 2: Right Hand Fluency
+    ├── phase3.md                      # Phase 3: The Left Hand & Bass Clef
     └── scores/                        # Scores & Sheet Music Directory
         ├── ode-to-joy-phase1.md       # Ode to Joy Sheet Music & Practice Guide
         ├── ode-to-joy-phase1.pdf      # Printable PDF Score
